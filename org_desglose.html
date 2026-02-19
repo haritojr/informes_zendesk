@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desglose Jerárquico - MP Intelligence</title>
+    <link rel="icon" type="image/png" href="assets/faviconmp-32x32.png">
+    <link rel="stylesheet" href="css/mp_style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+</head>
+<body>
+    <!-- SIN PRELOADER AQUÍ -->
+
+    <div class="app-container">
+        <!-- SIDEBAR ACTUALIZADA -->
+        <aside class="sidebar" id="appSidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <img src="assets/logo.png" alt="MP Logo" class="logo-img logo-invert">
+                </div>
+                <button id="sidebarToggle" title="Alternar menú">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link"><span class="nav-icon">🏠</span><span class="nav-text">Inicio</span></a>
+                <a href="solicitantes.html" class="nav-link"><span class="nav-icon">👤</span><span class="nav-text">Solicitantes</span></a>
+                <a href="organizaciones.html" class="nav-link"><span class="nav-icon">🏢</span><span class="nav-text">Globales</span></a>
+                <a href="org_desglose.html" class="nav-link active"><span class="nav-icon">📊</span><span class="nav-text">Desglose</span></a>
+                <a href="tickets_detalle.html" class="nav-link"><span class="nav-icon">⏱️</span><span class="nav-text">Auditoría</span></a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p>MP Intelligence v2.0</p>
+                <p class="opacity-50 mt-1">© 2026 Tech Access</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="page-header">
+                <div>
+                    <h1 class="page-title">Desglose Detallado</h1>
+                    <p class="page-subtitle">Jerarquía Organización > Solicitantes.</p>
+                </div>
+            </div>
+
+            <div class="card" style="align-items: stretch; text-align: left;">
+                <input type="text" id="searchInput" class="search-input mb-4" placeholder="Buscar organización o solicitante...">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 40px;"></th>
+                                <th>Organización</th>
+                                <th>Usuarios Activos</th>
+                                <th class="text-right">Total Tickets</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dataTable"></tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/core.js"></script>
+    <script src="js/org_desglose.js"></script>
+</body>
+</html>
